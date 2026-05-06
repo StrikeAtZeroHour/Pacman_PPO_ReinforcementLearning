@@ -22,3 +22,4 @@ ent_coef=0.02
 
 
 the average performance in the final model mspacman_1M = 1800
+<img src="mspacman_replay.gif" alt="Demo of the app's login flow" width="300" height="500">

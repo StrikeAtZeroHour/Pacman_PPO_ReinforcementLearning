@@ -8,8 +8,7 @@ import ale_py
 env = make_atari_env("ALE/MsPacman-v5", n_envs=1, seed=None,env_kwargs={"render_mode": "human"})
 env = VecNormalize(env, norm_obs=False, norm_reward=True, clip_reward=10.)
 env = VecFrameStack(env, n_stack=4) 
-
-# 2. 載入你模型
+# 2. 載入你的模型
 model = PPO.load("./500k/mspacman_500k", env=env)
 
 # 3. 運行測試
